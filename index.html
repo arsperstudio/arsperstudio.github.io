@@ -13,7 +13,7 @@
 <meta property="og:url" content="https://arsperstudio.github.io/">
 <link rel="canonical" href="https://arsperstudio.github.io/">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"ArsperStudio","url":"https://arsperstudio.github.io/","description":"Bağımsız oyun ve mobil yazılım stüdyosu","foundingDate":"2026-07-13","foundingLocation":{"@type":"Place","name":"Bursa, Türkiye"},"address":{"@type":"PostalAddress","addressLocality":"Bursa","addressCountry":"TR"},"founder":{"@type":"Person","name":"Emirhan Arslan","alternateName":"Handionii"},"numberOfEmployees":2}
+{"@context":"https://schema.org","@type":"Organization","@id":"https://arsperstudio.github.io/#org","name":"ArsperStudio","url":"https://arsperstudio.github.io/","email":"arsperstudio@gmail.com","description":"Bağımsız oyun ve mobil yazılım stüdyosu","foundingDate":"2026-07-13","foundingLocation":{"@type":"Place","name":"Bursa, Türkiye"},"address":{"@type":"PostalAddress","addressLocality":"Bursa","addressCountry":"TR"},"founder":{"@type":"Person","@id":"https://arsperstudio.github.io/handionii/#person","name":"Emirhan Arslan","alternateName":"Handionii","url":"https://arsperstudio.github.io/handionii/","jobTitle":"ArsperStudio kurucusu, oyun geliştirici ve içerik üreticisi","sameAs":["https://www.youtube.com/@handionii","https://kick.com/handionii","https://www.instagram.com/handionii/"]},"numberOfEmployees":2,"sameAs":["https://www.instagram.com/arsperstudio/","https://github.com/arsperstudio"]}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -67,6 +67,9 @@ section{padding:56px 0;border-top:1px solid var(--line)}
 .meta .st{border:0;padding:2px 0;color:var(--ink)}
 .meta .st.live{color:var(--live)}
 .name{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.1}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;font-family:var(--mono);font-size:14px}
+.links a{text-decoration:none;border:1px solid var(--line);border-radius:4px;padding:4px 10px;background:var(--panel)}
+.links a:hover{border-color:var(--accent)}
 .aka{color:var(--muted);font-family:var(--mono);font-size:14px;margin:6px 0 16px}
 .facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:28px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
 .facts div{padding:18px 20px;border-right:1px solid var(--line)}
@@ -176,7 +179,13 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 <div class="aka">Handionii adıyla da bilinir</div>
 <div class="text">
 <p>Emirhan Arslan, ArsperStudio'nun kurucusudur. Oyun, mod ve uygulama geliştirir, YouTube'da içerik üretir.</p>
-<p>Stüdyonun oyunlarının yanında kişisel yapay zekâ iş asistanı uygulaması Pusula'yı geliştirmiştir. Projelerini Türkçe öncelikli hazırlar, oyunlarına İngilizce dil seçeneği de ekler. YouTube kanalında Minecraft serisi ve projelerinin tanıtım videolarını yayınlar.</p>
+<p>Stüdyonun oyunlarının yanında kişisel yapay zekâ iş asistanı uygulaması Pusula'yı geliştirmiştir. Projelerini Türkçe öncelikli hazırlar, oyunlarına İngilizce dil seçeneği de ekler. YouTube kanalında Minecraft serisi ve projelerinin tanıtım videolarını yayınlar, Kick'te canlı yayın yapar ve yapay zekâ destekli müzikler üretir.</p>
+<p><a href="/handionii/">Handionii hakkında daha fazla bilgi</a></p>
+<div class="links" aria-label="Emirhan Arslan (Handionii) hesapları">
+<a href="https://www.youtube.com/@handionii" rel="me">YouTube</a>
+<a href="https://kick.com/handionii" rel="me">Kick</a>
+<a href="https://www.instagram.com/handionii/" rel="me">Instagram</a>
+</div>
 </div>
 </div>
 </div>
@@ -197,6 +206,10 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 <h2>İletişim</h2>
 <div class="text">
 <p>Basın ve iş birliği için: <a href="mailto:arsperstudio@gmail.com">arsperstudio@gmail.com</a></p>
+<div class="links" aria-label="ArsperStudio hesapları">
+<a href="https://www.instagram.com/arsperstudio/" rel="me">Instagram: arsperstudio</a>
+<a href="https://github.com/arsperstudio">GitHub</a>
+</div>
 <p>Pusula'yı Google Play'de "Pusula" adıyla bulabilirsiniz.</p>
 </div>
 </div>
