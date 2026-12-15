@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Handionii (Emirhan Arslan) — ArsperStudio kurucusu</title>
+<meta name="description" content="Handionii, ArsperStudio'nun kurucusu Emirhan Arslan'ın kullandığı addır. Oyun geliştirir, YouTube'da oyun videoları paylaşır, Kick'te yayın yapar ve yapay zekâ destekli müzikler üretir.">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Handionii (Emirhan Arslan)">
+<meta property="og:description" content="ArsperStudio kurucusu, oyun geliştirici, YouTube ve Kick içerik üreticisi.">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:url" content="https://arsperstudio.github.io/handionii/">
+<link rel="canonical" href="https://arsperstudio.github.io/handionii/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfilePage","mainEntity":{"@type":"Person","@id":"https://arsperstudio.github.io/handionii/#person","name":"Emirhan Arslan","alternateName":"Handionii","url":"https://arsperstudio.github.io/handionii/","jobTitle":"ArsperStudio kurucusu, oyun geliştirici ve içerik üreticisi","sameAs":["https://www.youtube.com/@handionii","https://kick.com/handionii","https://www.instagram.com/handionii/"],"worksFor":{"@type":"Organization","@id":"https://arsperstudio.github.io/#org","name":"ArsperStudio","url":"https://arsperstudio.github.io/"}}}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef0f4;--panel:#ffffff;--ink:#14213a;--muted:#56617b;--line:#c7cedb;--accent:#a8741a;--live:#1f7a4d;
+--display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;--body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1524;--panel:#161f35;--ink:#e9edf6;--muted:#9ba7c1;--line:#2b3652;--accent:#e2ae4c;--live:#5fcf97}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1524;--panel:#161f35;--ink:#e9edf6;--muted:#9ba7c1;--line:#2b3652;--accent:#e2ae4c;--live:#5fcf97}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1;margin:0;text-wrap:balance}
+h2{font-size:clamp(34px,6vw,52px);letter-spacing:.01em}
+p{margin:0;max-width:65ch}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.label{font-family:var(--mono);font-size:13px;color:var(--muted);letter-spacing:.04em}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.top{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding-block:18px}
+.brand{font-family:var(--display);font-weight:800;font-size:24px;letter-spacing:.04em;text-decoration:none}
+.brand span{color:var(--accent)}
+.nav{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px}
+.nav a{text-decoration:none;color:var(--muted);padding:4px 0;border-bottom:2px solid transparent}
+.nav a:hover{color:var(--ink);border-bottom-color:var(--accent)}
+.hero{padding-block:40px 56px}
+.hero h1{font-size:clamp(64px,15vw,168px);letter-spacing:-.01em;margin:10px 0 18px}
+.hero h1 span{color:var(--accent)}
+.lead{font-size:clamp(19px,2.4vw,23px);line-height:1.45;max-width:34ch}
+.heroGrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:end}
+.board{background:var(--panel);border:1px solid var(--line);border-radius:6px;font-family:var(--mono);font-size:14px}
+.board .head{padding:10px 14px;border-bottom:1px solid var(--line);color:var(--muted);display:flex;justify-content:space-between;gap:12px}
+.board ul{list-style:none;margin:0;padding:0}
+.board li{display:flex;justify-content:space-between;gap:12px;padding:9px 14px;border-bottom:1px dashed var(--line)}
+.board li:last-child{border-bottom:0}
+.st{white-space:nowrap}
+.st::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:8px;background:var(--accent)}
+.st.live{color:var(--live);font-weight:500}
+.st.live::before{background:var(--live)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 40px}
+.two .text{display:grid;gap:16px}
+.plist{display:grid;gap:0;margin-top:28px}
+.proj{display:grid;grid-template-columns:56px minmax(0,1.1fr) minmax(0,2fr);gap:8px 24px;padding:26px 0;border-top:1px solid var(--line)}
+.proj:last-child{border-bottom:1px solid var(--line)}
+.proj .no{font-family:var(--mono);color:var(--accent);font-size:14px;padding-top:8px}
+.proj h3{font-size:clamp(28px,4vw,38px)}
+.proj .sub{color:var(--muted);font-size:15px;margin-top:6px}
+.meta{display:flex;flex-wrap:wrap;gap:6px 8px;margin-top:12px;font-family:var(--mono);font-size:13px}
+.meta span{border:1px solid var(--line);border-radius:4px;padding:2px 8px;color:var(--muted)}
+.meta .st{border:0;padding:2px 0;color:var(--ink)}
+.meta .st.live{color:var(--live)}
+.name{font-family:var(--display);font-weight:600;font-size:28px;line-height:1.1}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px;font-family:var(--mono);font-size:14px}
+.links a{text-decoration:none;border:1px solid var(--line);border-radius:4px;padding:4px 10px;background:var(--panel)}
+.links a:hover{border-color:var(--accent)}
+.aka{color:var(--muted);font-family:var(--mono);font-size:14px;margin:6px 0 16px}
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:28px;border:1px solid var(--line);border-radius:6px;background:var(--panel)}
+.facts div{padding:18px 20px;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts dt{font-family:var(--mono);font-size:13px;color:var(--muted)}
+.facts dd{margin:6px 0 0;font-family:var(--display);font-weight:600;font-size:26px;line-height:1.1;font-variant-numeric:tabular-nums}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);font-size:14px}
+@media (max-width:720px){.heroGrid,.two,.proj{grid-template-columns:minmax(0,1fr)}.proj .no{padding-top:0}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div:nth-child(2){border-right:0}.facts div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+</style>
+</head>
+<body>
+<header class="wrap top">
+<a class="brand" href="/" lang="en">ARSPER<span>STUDIO</span></a>
+<nav class="nav" aria-label="Site"><a href="/">Ana sayfa</a><a href="/#projeler">Projeler</a><a href="/#iletisim">İletişim</a></nav>
+</header>
+<main>
+<div class="wrap hero">
+<div class="label">Kurucu · Bursa</div>
+<h1>HANDIONII</h1>
+<p class="lead">Emirhan Arslan. ArsperStudio'nun kurucusu, oyun geliştirici ve içerik üreticisi.</p>
+</div>
+<section>
+<div class="wrap two">
+<h2>Kimdir?</h2>
+<div class="text">
+<p>Handionii, Bursa'daki bağımsız oyun ve mobil yazılım stüdyosu <a href="/">ArsperStudio</a>'nun kurucusu Emirhan Arslan'ın kullandığı addır.</p>
+<p>ArsperStudio'da Sancak, Underbay: San Francisco ve Bullion Bay oyunlarını, stüdyonun kendi oyun motoru Arsper Engine'i ve kişisel yapay zekâ asistanı uygulaması Pusula'yı geliştirir.</p>
+<p>YouTube kanalında simülasyon oyunları ve Minecraft serisi başta olmak üzere oyun videoları ile projelerinin tanıtımlarını yayınlar. Kick'te canlı yayın yapar ve yapay zekâ destekli müzikler üretir.</p>
+</div>
+</div>
+</section>
+<section>
+<div class="wrap two">
+<h2>Hesaplar</h2>
+<div class="text">
+<div class="links" aria-label="Handionii hesapları">
+<a href="https://www.youtube.com/@handionii" rel="me">YouTube · @handionii</a>
+<a href="https://kick.com/handionii" rel="me">Kick · handionii</a>
+<a href="https://www.instagram.com/handionii/" rel="me">Instagram · handionii</a>
+</div>
+<p>Stüdyo: <a href="https://www.instagram.com/arsperstudio/">Instagram · arsperstudio</a> · <a href="https://github.com/arsperstudio">GitHub · arsperstudio</a></p>
+<p>İş birliği: <a href="mailto:arsperstudio@gmail.com">arsperstudio@gmail.com</a></p>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap">© 2026 ArsperStudio · Bursa</div>
+</footer>
+</body>
+</html>
