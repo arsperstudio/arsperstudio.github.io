@@ -1,0 +1,51 @@
+{
+ "sunucu": null,
+ "surum": "1.0.1",
+ "oyunlar": [
+  {
+   "slug": "oathbound-crowns",
+   "baslik": "Oathbound Crowns",
+   "tur": "Büyük strateji",
+   "tur_en": "Grand strategy",
+   "soz": "Bir hanedanı yüzyıllar boyunca yönet.",
+   "soz_en": "Rule one dynasty across the centuries.",
+   "kapak": "/oyun/crowns.jpg"
+  },
+  {
+   "slug": "marchlord",
+   "baslik": "Marchlord",
+   "tur": "Ortaçağ strateji ve rol yapma",
+   "tur_en": "Medieval strategy RPG",
+   "soz": "Sınır boyunda küçük bir birlikle başla, krallık kur.",
+   "soz_en": "Start with a handful of riders on the frontier. Build a kingdom.",
+   "kapak": "/oyun/marchlord.jpg"
+  },
+  {
+   "slug": "hearthmark",
+   "baslik": "Hearthmark",
+   "tur": "Hayatta kalma",
+   "tur_en": "Survival",
+   "soz": "Ormanda bir ocak yak. Gece olunca sönmesin.",
+   "soz_en": "Light a hearth in the forest. Keep it burning after dark.",
+   "kapak": "/oyun/hearthmark.jpg"
+  },
+  {
+   "slug": "underbay",
+   "baslik": "Underbay: San Francisco",
+   "tur": "Açık dünya aksiyon",
+   "tur_en": "Open-world action",
+   "soz": "İki karakter, bir şehir, sisin altında kalan işler.",
+   "soz_en": "Two leads, one city, and what the fog covers.",
+   "kapak": "/oyun/underbay.jpg"
+  },
+  {
+   "slug": "bullion-bay",
+   "baslik": "Bullion Bay",
+   "tur": "Şirket yönetimi",
+   "tur_en": "Company management",
+   "soz": "Küçük bir sermayeyle başla, şehri satın al.",
+   "soz_en": "Start with pocket change. Buy the city.",
+   "kapak": "/oyun/bullionbay.jpg"
+  }
+ ]
+}
