@@ -40,6 +40,9 @@ section{padding:56px 0;border-top:1px solid var(--line)}
 .nav{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px}
 .nav a{text-decoration:none;color:var(--muted);padding:4px 0;border-bottom:2px solid transparent}
 .nav a:hover{color:var(--ink);border-bottom-color:var(--accent)}
+.nav a.magaza{color:var(--ink);font-weight:600}
+.magazaBtn{display:table;margin-top:24px;padding:12px 24px;border-radius:5px;background:#e2ae4c;color:#1a1305;font-size:16px;font-weight:600;text-decoration:none}
+.magazaBtn:hover{filter:brightness(1.07)}
 .hero{padding-block:40px 56px}
 .hero h1{font-size:clamp(64px,15vw,168px);letter-spacing:-.01em;margin:10px 0 18px}
 .hero h1 span{color:var(--accent)}
@@ -84,6 +87,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 <header class="wrap top">
 <a class="brand" href="#ust" lang="en">ARSPER<span>STUDIO</span></a>
 <nav class="nav" aria-label="Sayfa bölümleri">
+<a class="magaza" href="magaza/">Mağaza</a>
 <a href="#hakkinda">Hakkında</a>
 <a href="#projeler">Projeler</a>
 <a href="#kurucu">Kurucu</a>
@@ -96,7 +100,7 @@ footer{border-top:1px solid var(--line);padding:22px 0 40px;color:var(--muted);f
 <div class="label">Bursa · 13 Temmuz 2026'dan beri</div>
 <h1 lang="en">ARSPER<span>STUDIO</span></h1>
 <div class="heroGrid">
-<p class="lead">Oyun ve mobil yazılım stüdyosu. PC ve mobil için oyunlar, mobil uygulamalar ve kendi oyun motorumuzu geliştiriyoruz.</p>
+<p class="lead">Oyun ve mobil yazılım stüdyosu. PC ve mobil için oyunlar, mobil uygulamalar ve kendi oyun motorumuzu geliştiriyoruz.<a class="magazaBtn" href="magaza/">Oyun mağazasına git</a></p>
 <div class="board" aria-label="Proje durumları">
 <div class="head"><span>proje durumu</span><span>5 proje</span></div>
 <ul>
