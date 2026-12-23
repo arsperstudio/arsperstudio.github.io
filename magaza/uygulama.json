@@ -1,6 +1,10 @@
 {
  "sunucu": null,
- "surum": "1.0.1",
+ "surum": "1.1.0",
+ "paket": {
+  "boyut": 91756713,
+  "sha256": "47c034d60fcc185f114d4dae1715b0ee346c37b54c058f3470b65a4a9d2acd33"
+ },
  "oyunlar": [
   {
    "slug": "oathbound-crowns",
