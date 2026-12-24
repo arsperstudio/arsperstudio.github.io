@@ -70,3 +70,5 @@ footer{border-top:1px solid var(--line);padding-block:24px 34px;color:var(--mute
 .raf article{grid-template-columns:minmax(0,1fr);padding:0 0 18px;gap:12px}.raf img{width:100%;height:auto;aspect-ratio:16/9}.raf article>:not(img){margin-inline:18px}
 .kahraman .w{min-height:62svh}.kahraman p{font-size:18px}.top nav{gap:2px 18px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.yorumlar{list-style:none;padding:0}.yorumlar li{padding:18px 0;border-top:1px solid var(--line)}.yorumlar .iyi{color:var(--ok)}.yorumlar .kotu{color:var(--bad)}.yorumlar small{color:var(--muted)}.yorumlar p{white-space:pre-line;margin-top:6px}input[type=radio]{width:20px;height:20px;min-height:0;accent-color:var(--accent);flex:none;margin:2px 0 0}
