@@ -1,9 +1,9 @@
 {
  "sunucu": "https://arsperstudio.duckdns.org",
- "surum": "1.6.0",
+ "surum": "1.6.1",
  "paket": {
-  "boyut": 91766963,
-  "sha256": "474cd1257c0fba69cba8478b28745076d23061c2792c42c402674d68dcd87bdb"
+  "boyut": 91768146,
+  "sha256": "fae376e540d64b5bcc220749f1933b8d787062ca512e56d4ac06d15c8c711679"
  },
  "oyunlar": [
   {
