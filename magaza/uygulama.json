@@ -1,9 +1,9 @@
 {
  "sunucu": "https://arsperstudio.duckdns.org",
- "surum": "1.4.0",
+ "surum": "1.5.0",
  "paket": {
-  "boyut": 91758889,
-  "sha256": "ec14941bcd25e7d8f6f69ce06f315bd527b38d482e36524c21e5e4283da4d9fc"
+  "boyut": 91768611,
+  "sha256": "025f0a5462cec4351fc285979d33ba41d65428840ee798de5f113af2a285af77"
  },
  "oyunlar": [
   {
@@ -26,7 +26,7 @@
   },
   {
    "slug": "hearthmark",
-   "baslik": "Hearthmark",
+   "baslik": "Cinderpine",
    "tur": "Hayatta kalma",
    "tur_en": "Survival",
    "soz": "Ormanda bir ocak yak. Gece olunca sönmesin.",
