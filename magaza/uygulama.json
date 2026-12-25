@@ -50,6 +50,24 @@
    "soz": "Küçük bir sermayeyle başla, şehri satın al.",
    "soz_en": "Start with pocket change. Buy the city.",
    "kapak": "/oyun/bullionbay.jpg"
+  },
+  {
+   "slug": "patron",
+   "baslik": "Patron",
+   "tur": "Şirket yönetimi",
+   "tur_en": "Business management",
+   "soz": "Dedenden kalan 150 lirayla kasabayı geri al.",
+   "soz_en": "Win the town back with the 150 lira your grandfather left.",
+   "kapak": "/oyun/patron.jpg"
+  },
+  {
+   "slug": "altin-kosusu",
+   "baslik": "Altın Koşusu",
+   "tur": "Koşu",
+   "tur_en": "Endless runner",
+   "soz": "Koş, atla, altınları topla.",
+   "soz_en": "Run, jump, grab the gold.",
+   "kapak": "/oyun/altin-kosusu.jpg"
   }
  ]
 }
